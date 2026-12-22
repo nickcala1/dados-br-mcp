@@ -1,0 +1,7 @@
+# Lido pela Render (render.com) para publicar o servidor a partir do GitHub.
+services:
+  - type: web
+    name: dados-br-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /
